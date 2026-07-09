@@ -32,7 +32,7 @@
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,git,github,vscode,react,vite,nextjs" />
+  <img src="https://skillicons.dev/icons?i=js,tailwind,git,github,vscode,nextjs,react,vite" />
 </p>
 
 > 📌 Currently exploring: **React, APIs, LocalStorage projects, and real-world dashboard systems**
